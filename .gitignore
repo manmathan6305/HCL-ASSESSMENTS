@@ -1,0 +1,11 @@
+# Compiled Java class files and build output
+out/
+*.class
+*.jar
+
+# IDE / OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
