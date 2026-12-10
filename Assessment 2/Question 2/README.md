@@ -1,6 +1,6 @@
 # Question 2 – Online Course Enrollment and Analytics Management System
 
-A clean, easy-to-read SQL implementation covering schema design, sample data, joins, aggregations, views, indexes, and transactions.
+A clean, SQL implementation covering schema design, sample data, joins, aggregations, views, indexes, and transactions.
 
 ## File
 
