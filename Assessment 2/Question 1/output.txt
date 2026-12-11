@@ -1,0 +1,83 @@
+﻿=== ALL STUDENT RECORDS ===
+ID: 101 | Name: Aarav Sharma     | Dept: Computer Science       | Sem: 5 | Marks: [92.0, 88.0, 95.0] | Total: 275.0 | Avg: 91.67 | 91.67%
+ID: 102 | Name: Diya Nair        | Dept: Computer Science       | Sem: 5 | Marks: [84.0, 79.0, 86.0] | Total: 249.0 | Avg: 83.00 | 83.00%
+ID: 103 | Name: Rohan Verma      | Dept: Computer Science       | Sem: 3 | Marks: [68.0, 72.0, 65.0] | Total: 205.0 | Avg: 68.33 | 68.33%
+ID: 104 | Name: Sneha Iyer       | Dept: Information Technology | Sem: 6 | Marks: [91.0, 94.0, 89.0] | Total: 274.0 | Avg: 91.33 | 91.33%
+ID: 105 | Name: Karthik Reddy    | Dept: Information Technology | Sem: 6 | Marks: [76.0, 78.0, 74.0] | Total: 228.0 | Avg: 76.00 | 76.00%
+ID: 106 | Name: Meera Krishnan   | Dept: Information Technology | Sem: 4 | Marks: [62.0, 64.0, 59.0] | Total: 185.0 | Avg: 61.67 | 61.67%
+ID: 107 | Name: Vikram Joshi     | Dept: Electronics            | Sem: 5 | Marks: [85.0, 81.0, 88.0] | Total: 254.0 | Avg: 84.67 | 84.67%
+ID: 108 | Name: Ananya Gupta     | Dept: Electronics            | Sem: 5 | Marks: [90.0, 87.0, 91.0] | Total: 268.0 | Avg: 89.33 | 89.33%
+ID: 109 | Name: Siddharth Menon  | Dept: Electronics            | Sem: 3 | Marks: [55.0, 61.0, 58.0] | Total: 174.0 | Avg: 58.00 | 58.00%
+ID: 110 | Name: Priya Deshmukh   | Dept: Mechanical             | Sem: 7 | Marks: [78.0, 82.0, 80.0] | Total: 240.0 | Avg: 80.00 | 80.00%
+ID: 111 | Name: Aditya Kulkarni  | Dept: Mechanical             | Sem: 7 | Marks: [71.0, 69.0, 74.0] | Total: 214.0 | Avg: 71.33 | 71.33%
+ID: 112 | Name: Neha Chatterjee  | Dept: Mechanical             | Sem: 4 | Marks: [88.0, 84.0, 86.0] | Total: 258.0 | Avg: 86.00 | 86.00%
+
+=== STUDENTS SCORING MORE THAN 75% ===
+ID: 101 | Name: Aarav Sharma     | Dept: Computer Science       | Sem: 5 | Marks: [92.0, 88.0, 95.0] | Total: 275.0 | Avg: 91.67 | 91.67%
+ID: 102 | Name: Diya Nair        | Dept: Computer Science       | Sem: 5 | Marks: [84.0, 79.0, 86.0] | Total: 249.0 | Avg: 83.00 | 83.00%
+ID: 104 | Name: Sneha Iyer       | Dept: Information Technology | Sem: 6 | Marks: [91.0, 94.0, 89.0] | Total: 274.0 | Avg: 91.33 | 91.33%
+ID: 105 | Name: Karthik Reddy    | Dept: Information Technology | Sem: 6 | Marks: [76.0, 78.0, 74.0] | Total: 228.0 | Avg: 76.00 | 76.00%
+ID: 107 | Name: Vikram Joshi     | Dept: Electronics            | Sem: 5 | Marks: [85.0, 81.0, 88.0] | Total: 254.0 | Avg: 84.67 | 84.67%
+ID: 108 | Name: Ananya Gupta     | Dept: Electronics            | Sem: 5 | Marks: [90.0, 87.0, 91.0] | Total: 268.0 | Avg: 89.33 | 89.33%
+ID: 110 | Name: Priya Deshmukh   | Dept: Mechanical             | Sem: 7 | Marks: [78.0, 82.0, 80.0] | Total: 240.0 | Avg: 80.00 | 80.00%
+ID: 112 | Name: Neha Chatterjee  | Dept: Mechanical             | Sem: 4 | Marks: [88.0, 84.0, 86.0] | Total: 258.0 | Avg: 86.00 | 86.00%
+
+=== AVERAGE MARKS ===
+Overall Average Total Marks: 235.33 / 300
+Overall Average Percentage : 78.44%
+
+=== TOPPER (HIGHEST TOTAL MARKS) ===
+ID: 101 | Name: Aarav Sharma     | Dept: Computer Science       | Sem: 5 | Marks: [92.0, 88.0, 95.0] | Total: 275.0 | Avg: 91.67 | 91.67%
+
+=== STUDENTS GROUPED BY DEPARTMENT ===
+
+Department: Information Technology (3 students)
+ID: 104 | Name: Sneha Iyer       | Dept: Information Technology | Sem: 6 | Marks: [91.0, 94.0, 89.0] | Total: 274.0 | Avg: 91.33 | 91.33%
+ID: 105 | Name: Karthik Reddy    | Dept: Information Technology | Sem: 6 | Marks: [76.0, 78.0, 74.0] | Total: 228.0 | Avg: 76.00 | 76.00%
+ID: 106 | Name: Meera Krishnan   | Dept: Information Technology | Sem: 4 | Marks: [62.0, 64.0, 59.0] | Total: 185.0 | Avg: 61.67 | 61.67%
+
+Department: Electronics (3 students)
+ID: 107 | Name: Vikram Joshi     | Dept: Electronics            | Sem: 5 | Marks: [85.0, 81.0, 88.0] | Total: 254.0 | Avg: 84.67 | 84.67%
+ID: 108 | Name: Ananya Gupta     | Dept: Electronics            | Sem: 5 | Marks: [90.0, 87.0, 91.0] | Total: 268.0 | Avg: 89.33 | 89.33%
+ID: 109 | Name: Siddharth Menon  | Dept: Electronics            | Sem: 3 | Marks: [55.0, 61.0, 58.0] | Total: 174.0 | Avg: 58.00 | 58.00%
+
+Department: Computer Science (3 students)
+ID: 101 | Name: Aarav Sharma     | Dept: Computer Science       | Sem: 5 | Marks: [92.0, 88.0, 95.0] | Total: 275.0 | Avg: 91.67 | 91.67%
+ID: 102 | Name: Diya Nair        | Dept: Computer Science       | Sem: 5 | Marks: [84.0, 79.0, 86.0] | Total: 249.0 | Avg: 83.00 | 83.00%
+ID: 103 | Name: Rohan Verma      | Dept: Computer Science       | Sem: 3 | Marks: [68.0, 72.0, 65.0] | Total: 205.0 | Avg: 68.33 | 68.33%
+
+Department: Mechanical (3 students)
+ID: 110 | Name: Priya Deshmukh   | Dept: Mechanical             | Sem: 7 | Marks: [78.0, 82.0, 80.0] | Total: 240.0 | Avg: 80.00 | 80.00%
+ID: 111 | Name: Aditya Kulkarni  | Dept: Mechanical             | Sem: 7 | Marks: [71.0, 69.0, 74.0] | Total: 214.0 | Avg: 71.33 | 71.33%
+ID: 112 | Name: Neha Chatterjee  | Dept: Mechanical             | Sem: 4 | Marks: [88.0, 84.0, 86.0] | Total: 258.0 | Avg: 86.00 | 86.00%
+
+=== STUDENTS SORTED BY TOTAL MARKS (HIGHEST TO LOWEST) ===
+ID: 101 | Name: Aarav Sharma     | Dept: Computer Science       | Sem: 5 | Marks: [92.0, 88.0, 95.0] | Total: 275.0 | Avg: 91.67 | 91.67%
+ID: 104 | Name: Sneha Iyer       | Dept: Information Technology | Sem: 6 | Marks: [91.0, 94.0, 89.0] | Total: 274.0 | Avg: 91.33 | 91.33%
+ID: 108 | Name: Ananya Gupta     | Dept: Electronics            | Sem: 5 | Marks: [90.0, 87.0, 91.0] | Total: 268.0 | Avg: 89.33 | 89.33%
+ID: 112 | Name: Neha Chatterjee  | Dept: Mechanical             | Sem: 4 | Marks: [88.0, 84.0, 86.0] | Total: 258.0 | Avg: 86.00 | 86.00%
+ID: 107 | Name: Vikram Joshi     | Dept: Electronics            | Sem: 5 | Marks: [85.0, 81.0, 88.0] | Total: 254.0 | Avg: 84.67 | 84.67%
+ID: 102 | Name: Diya Nair        | Dept: Computer Science       | Sem: 5 | Marks: [84.0, 79.0, 86.0] | Total: 249.0 | Avg: 83.00 | 83.00%
+ID: 110 | Name: Priya Deshmukh   | Dept: Mechanical             | Sem: 7 | Marks: [78.0, 82.0, 80.0] | Total: 240.0 | Avg: 80.00 | 80.00%
+ID: 105 | Name: Karthik Reddy    | Dept: Information Technology | Sem: 6 | Marks: [76.0, 78.0, 74.0] | Total: 228.0 | Avg: 76.00 | 76.00%
+ID: 111 | Name: Aditya Kulkarni  | Dept: Mechanical             | Sem: 7 | Marks: [71.0, 69.0, 74.0] | Total: 214.0 | Avg: 71.33 | 71.33%
+ID: 103 | Name: Rohan Verma      | Dept: Computer Science       | Sem: 3 | Marks: [68.0, 72.0, 65.0] | Total: 205.0 | Avg: 68.33 | 68.33%
+ID: 106 | Name: Meera Krishnan   | Dept: Information Technology | Sem: 4 | Marks: [62.0, 64.0, 59.0] | Total: 185.0 | Avg: 61.67 | 61.67%
+ID: 109 | Name: Siddharth Menon  | Dept: Electronics            | Sem: 3 | Marks: [55.0, 61.0, 58.0] | Total: 174.0 | Avg: 58.00 | 58.00%
+
+=== TOPPERS LIST (TOP 3) ===
+ID: 101 | Name: Aarav Sharma     | Dept: Computer Science       | Sem: 5 | Marks: [92.0, 88.0, 95.0] | Total: 275.0 | Avg: 91.67 | 91.67%
+ID: 104 | Name: Sneha Iyer       | Dept: Information Technology | Sem: 6 | Marks: [91.0, 94.0, 89.0] | Total: 274.0 | Avg: 91.33 | 91.33%
+ID: 108 | Name: Ananya Gupta     | Dept: Electronics            | Sem: 5 | Marks: [90.0, 87.0, 91.0] | Total: 268.0 | Avg: 89.33 | 89.33%
+
+=== OPTIONAL STUDENT LOOKUP ===
+ID 104 Found -> ID: 104 | Name: Sneha Iyer       | Dept: Information Technology | Sem: 6 | Marks: [91.0, 94.0, 89.0] | Total: 274.0 | Avg: 91.33 | 91.33%
+ID 999 Not Found -> Student record is unavailable.
+
+=== ASYNC DEPARTMENT-WISE PERFORMANCE REPORT ===
+Generated by: ForkJoinPool.commonPool-worker-1
+Computer Science       | Students: 3 | Avg Total: 243.00 | Avg Pct: 81.00% | >75%: 2 | Topper: Aarav Sharma (275.0)
+Electronics            | Students: 3 | Avg Total: 232.00 | Avg Pct: 77.33% | >75%: 2 | Topper: Ananya Gupta (268.0)
+Information Technology | Students: 3 | Avg Total: 229.00 | Avg Pct: 76.33% | >75%: 2 | Topper: Sneha Iyer (274.0)
+Mechanical             | Students: 3 | Avg Total: 237.33 | Avg Pct: 79.11% | >75%: 2 | Topper: Neha Chatterjee (258.0)
+
