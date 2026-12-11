@@ -1,7 +1,5 @@
 # Assessment 2 – Modern Java Programming and SQL Implementation
 
-Simple, readable, and easy-to-understand solutions organized into `Question 1` and `Question 2`.
-
 ## Structure
 
 ```text
